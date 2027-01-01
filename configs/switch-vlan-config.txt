@@ -1,0 +1,101 @@
+! ============================================================
+! Example managed-switch VLAN configuration (TEMPLATE)
+! Cisco-style CLI shown; translate to your vendor's syntax.
+! Placeholder credentials — change everything before use.
+! ============================================================
+
+! --- VLAN definitions ---
+vlan 10
+ name MANAGEMENT
+vlan 20
+ name STAFF
+vlan 30
+ name SERVERS
+vlan 40
+ name VOICE
+vlan 50
+ name PRINTERS_IOT
+vlan 60
+ name CAMERAS
+vlan 70
+ name GUEST
+vlan 999
+ name DEAD_PARKING
+exit
+
+! --- Trunk to firewall (all VLANs, native = dead VLAN) ---
+interface GigabitEthernet1/0/1
+ description TRUNK-TO-FIREWALL
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,30,40,50,60,70
+ switchport trunk native vlan 999
+exit
+
+! --- Trunks to wireless APs ---
+interface range GigabitEthernet1/0/2-4
+ description TRUNK-TO-AP
+ switchport mode trunk
+ switchport trunk allowed vlan 10,20,50,70
+ switchport trunk native vlan 999
+exit
+
+! --- Staff access ports (example range) ---
+interface range GigabitEthernet1/0/5-16
+ description STAFF-DROPS
+ switchport mode access
+ switchport access vlan 20
+ spanning-tree portfast
+ spanning-tree bpduguard enable
+exit
+
+! --- Server ports ---
+interface range GigabitEthernet1/0/17-18
+ description SERVERS
+ switchport mode access
+ switchport access vlan 30
+ spanning-tree portfast
+exit
+
+! --- VoIP phones (PoE) ---
+interface range GigabitEthernet1/0/19-22
+ description VOIP-PHONES
+ switchport mode access
+ switchport access vlan 40
+ mls qos trust dscp
+exit
+
+! --- Printers / IoT ---
+interface GigabitEthernet1/0/23
+ description PRINTER
+ switchport mode access
+ switchport access vlan 50
+exit
+
+! --- Cameras (PoE) ---
+interface range GigabitEthernet1/0/24-28
+ description CAMERAS
+ switchport mode access
+ switchport access vlan 60
+exit
+
+! --- Unused ports: shut down + park in dead VLAN ---
+interface range GigabitEthernet1/0/29-48
+ description UNUSED
+ switchport mode access
+ switchport access vlan 999
+ shutdown
+exit
+
+! --- Management interface (VLAN 10 only) ---
+interface Vlan10
+ ip address 10.10.10.2 255.255.255.0
+ no shutdown
+exit
+ip default-gateway 10.10.10.1
+
+! --- Hardening reminders (vendor syntax varies) ---
+! - Unique admin credentials; SSH only, disable Telnet/HTTP
+! - DHCP snooping + dynamic ARP inspection if supported
+! - 802.1X / port security on staff drops where feasible
+! - Syslog to central collector; NTP to firewall (10.10.10.1)
+! - Save config; back up off-device after every change

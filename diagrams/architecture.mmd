@@ -1,0 +1,20 @@
+flowchart TB
+    Internet((Internet))
+    ISP1[Primary ISP]
+    ISP2[Secondary ISP / LTE failover]
+    FW[Firewall / Router<br/>IDS-IPS · DNS filtering · VPN]
+    SW[Managed Core / Access Switches<br/>802.1Q VLAN trunks · PoE]
+    AP[Wireless APs<br/>WPA3-Enterprise]
+    Internet --> ISP1 --> FW
+    Internet --> ISP2 --> FW
+    FW --> SW
+    SW --> AP
+    SW --> Staff[VLAN 20 · Staff]
+    SW --> Servers[VLAN 30 · Servers / NAS]
+    SW --> Voice[VLAN 40 · VoIP]
+    SW --> IoT[VLAN 50 · Printers / IoT]
+    SW --> Cameras[VLAN 60 · Cameras / NVR]
+    AP --> StaffWiFi[SSID: Office-Staff]
+    AP --> Guest[VLAN 70 · Guest Wi-Fi<br/>client isolation]
+    Remote[Remote staff] -->|WireGuard / IPsec VPN + MFA| FW
+    FW --> Logs[Logging / SIEM<br/>syslog + alerts]
