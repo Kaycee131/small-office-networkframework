@@ -183,6 +183,7 @@ Controls are mapped to **NIST Cybersecurity Framework 2.0** (Govern, Identify, P
 │   ├── switch-vlan-config.txt # Example managed-switch VLAN config (template)
 │   └── wireless-config.md     # Example SSID / RADIUS configuration summary
 └── diagrams/
+    ├── architecture.svg       # Architecture diagram (embedded above)
     └── architecture.mmd       # Mermaid source for the architecture diagram
 ```
 
