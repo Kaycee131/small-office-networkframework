@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 900" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1400" height="900" fill="white"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6 Z" fill="#2f5d8a"/></marker></defs>
+<text x="700" y="40" text-anchor="middle" font-size="34" font-weight="bold" fill="#14324f">Small Office Network Framework</text>
+<text x="700" y="72" text-anchor="middle" font-size="19" fill="#445566">Security-first design · 7 default-deny VLANs · NIST CSF 2.0 / CIS Controls v8</text>
+<line x1="620" y1="155.0" x2="520" y2="185.0" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="780" y1="155.0" x2="880" y2="185.0" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="520" y1="255.0" x2="620" y2="290" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="880" y1="255.0" x2="780" y2="290" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="320" y1="240" x2="480" y2="310" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="920" y1="330" x2="1020" y2="330" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="700" y1="370" x2="700" y2="410" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="960" y1="440" x2="1020" y2="450" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="480" y1="490" x2="140" y2="552.0" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="480" y1="490" x2="340" y2="552.0" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="540" y1="490" x2="540" y2="552.0" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="740" y1="490" x2="740" y2="552.0" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="920" y1="490" x2="940" y2="552.0" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="920" y1="490" x2="1140" y2="552.0" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="1120" y1="490" x2="1000" y2="692.0" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<line x1="1240" y1="490" x2="1260" y2="692.0" stroke="#2f5d8a" stroke-width="2.5" marker-end="url(#a)"/>
+<text x="350" y="295" font-size="15" fill="#445566">WireGuard/IPsec</text>
+<rect x="570.0" y="85.0" width="260" height="70" rx="14" fill="#fff4e0" stroke="#b07a1e" stroke-width="2.5"/>
+<text x="700" y="127" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">Internet</text>
+<rect x="330.0" y="185.0" width="300" height="70" rx="14" fill="#eef4fb" stroke="#2f5d8a" stroke-width="2.5"/>
+<text x="480" y="227" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">Primary ISP</text>
+<rect x="750.0" y="185.0" width="340" height="70" rx="14" fill="#eef4fb" stroke="#2f5d8a" stroke-width="2.5"/>
+<text x="920" y="227" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">Secondary ISP / LTE failover</text>
+<rect x="40.0" y="185.0" width="280" height="70" rx="14" fill="#eaf7ee" stroke="#2e7d4f" stroke-width="2.5"/>
+<text x="180" y="214" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">Remote staff</text>
+<text x="180" y="244" text-anchor="middle" font-size="16" fill="#445566">VPN + MFA</text>
+<rect x="480.0" y="290.0" width="440" height="80" rx="14" fill="#fdecec" stroke="#aa3333" stroke-width="2.5"/>
+<text x="700" y="324" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">Firewall / Router</text>
+<text x="700" y="354" text-anchor="middle" font-size="16" fill="#445566">IDS-IPS · DNS filtering · VPN</text>
+<rect x="1020.0" y="290.0" width="320" height="80" rx="14" fill="#f3eafd" stroke="#6a4fa3" stroke-width="2.5"/>
+<text x="1180" y="324" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">Logging / SIEM</text>
+<text x="1180" y="354" text-anchor="middle" font-size="16" fill="#445566">syslog + alerts</text>
+<rect x="440.0" y="410.0" width="520" height="80" rx="14" fill="#eef4fb" stroke="#2f5d8a" stroke-width="2.5"/>
+<text x="700" y="444" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">Managed Core / Access Switches</text>
+<text x="700" y="474" text-anchor="middle" font-size="16" fill="#445566">802.1Q VLAN trunks · PoE</text>
+<rect x="1020.0" y="410.0" width="320" height="80" rx="14" fill="#eef4fb" stroke="#2f5d8a" stroke-width="2.5"/>
+<text x="1180" y="444" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">Wireless APs</text>
+<text x="1180" y="474" text-anchor="middle" font-size="16" fill="#445566">WPA3-Enterprise</text>
+<rect x="50.0" y="555.0" width="180" height="90" rx="14" fill="#eef4fb" stroke="#2f5d8a" stroke-width="2.5"/>
+<text x="140" y="594" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">VLAN 10</text>
+<text x="140" y="624" text-anchor="middle" font-size="16" fill="#445566">Management</text>
+<rect x="250.0" y="555.0" width="180" height="90" rx="14" fill="#eef4fb" stroke="#2f5d8a" stroke-width="2.5"/>
+<text x="340" y="594" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">VLAN 20</text>
+<text x="340" y="624" text-anchor="middle" font-size="16" fill="#445566">Staff</text>
+<rect x="450.0" y="555.0" width="180" height="90" rx="14" fill="#eef4fb" stroke="#2f5d8a" stroke-width="2.5"/>
+<text x="540" y="594" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">VLAN 30</text>
+<text x="540" y="624" text-anchor="middle" font-size="16" fill="#445566">Servers / NAS</text>
+<rect x="650.0" y="555.0" width="180" height="90" rx="14" fill="#eef4fb" stroke="#2f5d8a" stroke-width="2.5"/>
+<text x="740" y="594" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">VLAN 40</text>
+<text x="740" y="624" text-anchor="middle" font-size="16" fill="#445566">VoIP</text>
+<rect x="850.0" y="555.0" width="180" height="90" rx="14" fill="#eef4fb" stroke="#2f5d8a" stroke-width="2.5"/>
+<text x="940" y="594" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">VLAN 50</text>
+<text x="940" y="624" text-anchor="middle" font-size="16" fill="#445566">Printers / IoT</text>
+<rect x="1050.0" y="555.0" width="180" height="90" rx="14" fill="#eef4fb" stroke="#2f5d8a" stroke-width="2.5"/>
+<text x="1140" y="594" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">VLAN 60</text>
+<text x="1140" y="624" text-anchor="middle" font-size="16" fill="#445566">Cameras / NVR</text>
+<rect x="790.0" y="695.0" width="300" height="90" rx="14" fill="#eaf7ee" stroke="#2e7d4f" stroke-width="2.5"/>
+<text x="940" y="734" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">SSID: Office-Staff</text>
+<text x="940" y="764" text-anchor="middle" font-size="16" fill="#445566">→ VLAN 20</text>
+<rect x="1140.0" y="695.0" width="240" height="90" rx="14" fill="#fff4e0" stroke="#b07a1e" stroke-width="2.5"/>
+<text x="1260" y="734" text-anchor="middle" font-size="20" font-weight="bold" fill="#14324f">VLAN 70 · Guest</text>
+<text x="1260" y="764" text-anchor="middle" font-size="16" fill="#445566">client isolation</text>
+<text x="700" y="865" text-anchor="middle" font-size="19" font-style="italic" fill="#445566">Default-deny between VLANs · Cameras/IoT: no internet · Guest: internet-only</text>
+</svg>

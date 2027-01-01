@@ -4,6 +4,8 @@ A security-first network design framework for a small office (10–50 users, sin
 
 **Author:** Kelechi Chukwu — Cybersecurity & IT Security Analyst | Incident Response | Threat Monitoring | Risk Assessment | M.S. Cybersecurity
 
+![Small office network architecture diagram](diagrams/architecture.svg)
+
 ---
 
 ## Why this design
