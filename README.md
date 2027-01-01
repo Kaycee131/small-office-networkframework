@@ -2,7 +2,7 @@
 
 A security-first network design framework for a small office (10–50 users, single site, hybrid cloud). It provides a complete, vendor-neutral blueprint — segmentation, IP addressing, wireless, firewall policy, remote access, and security controls mapped to NIST CSF 2.0 and CIS Controls v8 — that a small business can implement with commodity hardware or hand to an MSP.
 
-**Author:** Kelechi Chukwu — Cybersecurity & IT Security Analyst | Incident Response | Threat Monitoring | Risk Assessment | M.S. Cybersecurity
+**Author:** Kelechi Chukwu — Cybersecurity & IT Security Analyst | Incident Response | Threat Monitoring | Risk Assessment | M.S. Computer Science (Cybersecurity concentration)
 
 ![Small office network architecture diagram](diagrams/architecture.svg)
 
